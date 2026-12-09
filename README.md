@@ -1,5 +1,7 @@
 # Fantatlas
 
+[日本語](README.ja.md)
+
 Fantasy map editor. This repository contains built web distribution files only.
 The original source code and development history are not included.
 
